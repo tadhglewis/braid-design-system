@@ -250,7 +250,7 @@
     "react-router-dom": "^6.3.0",
     "sanitize-html": "^2.12.1",
     "sku": "14.2.0",
-    "storybook": "7.6.20",
+    "storybook": "7.6.21",
     "svgo": "^2.8.0",
     "title-case": "^3.0.3"
   },
