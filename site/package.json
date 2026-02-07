@@ -62,7 +62,7 @@
     "react-use": "^17.4.0",
     "recoil": "^0.7.2",
     "sku": "14.2.0",
-    "webpack": "^5.76.0"
+    "webpack": "^5.104.1"
   },
   "skuSkipPostInstall": true,
   "skuSkipConfigure": true,
